@@ -1,12 +1,14 @@
 ---
 name: unwaffle
 description: Przepisuje ostatnią odpowiedź agenta, zostawiając tylko to, co wpływa na decyzje lub działania operatora.
-argument-hint: [tekst]
+argument-hint: [dodatkowe instrukcje]
 ---
 
 # Usuń z odpowiedzi wszystko, co nic nie wnosi
 
-Przepisz swoją ostatnią odpowiedź w tej rozmowie albo tekst podany na wejściu: $ARGUMENTS
+Przepisz swoją ostatnią odpowiedź w tej rozmowie.
+
+Dodatkowe instrukcje operatora (mogą być puste): $ARGUMENTS
 
 ## Zasady
 

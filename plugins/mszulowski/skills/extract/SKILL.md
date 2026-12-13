@@ -1,7 +1,7 @@
 ---
 name: extract
 description: Wypisuje z bieżącej rozmowy to, co operator stwierdził we wskazanym zakresie (np. decyzje, cele, wymagania), jako krótką listę punktów.
-argument-hint: [co wyciągnąć, np. "wymagania co do rękawiczek"]
+argument-hint: '[co wyciągnąć, np. "wymagania co do rękawiczek"]'
 ---
 
 # Wypisz z tej rozmowy jako listę punktów: $ARGUMENTS

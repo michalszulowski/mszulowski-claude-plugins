@@ -1,7 +1,7 @@
 ---
 name: unwaffle
 description: Przepisuje ostatnią odpowiedź agenta, zostawiając tylko to, co wpływa na decyzje lub działania operatora.
-argument-hint: [dodatkowe instrukcje]
+argument-hint: '[dodatkowe instrukcje]'
 ---
 
 # Usuń z odpowiedzi wszystko, co nic nie wnosi

@@ -32,7 +32,3 @@ Czego nie robić:
 ## Format wyjściowy
 
 Dokładny format odpowiedzi to twoja decyzja (o ile argumenty tego nie precyzują), ale pamiętaj, żeby podawać źródła do swoich twierdzeń, jeśli podajesz konkretne dane, np. jak podajesz konktretne liczby albo konkretne cytaty to podaj do nich źródło.
-
-## Kontekst
-
-Jeżeli w projekcie istnieje plik `.claude/context/project-context.md`, odczytaj go - zawiera kontekst projektu.
